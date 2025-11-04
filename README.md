@@ -15,6 +15,20 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Copy the example environment file and provide the credentials for any
+remote computers or APIs you plan to use (the CLI only requires an OpenAI
+API key by default):
+
+```shell
+cp .env.example .env
+```
+
+At this point you can verify the installation by running the unit tests:
+
+```shell
+pytest
+```
+
 Run CLI to let CUA use a local browser window, using [playwright](https://playwright.dev/). (Stop with CTRL+C)
 
 ```shell
